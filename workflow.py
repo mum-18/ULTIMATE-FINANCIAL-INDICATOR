@@ -6,6 +6,12 @@ Coordinates Stage A (Parallel Data & Research) -> Stage B (Parallel Market Analy
 """
 from __future__ import annotations
 
+import os
+import sys
+_ROOT_DIR = os.path.dirname(os.path.abspath(__file__))
+if _ROOT_DIR not in sys.path:
+    sys.path.insert(0, _ROOT_DIR)
+
 from typing import Any, Dict, Optional
 
 from database.db_manager import DB_PATH, DatabaseManager
